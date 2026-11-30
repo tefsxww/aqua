@@ -14,30 +14,84 @@
     </header>
 
     <main>
+        <!-- SOBRE -->
         <section class="sobre">
             <h2>Sobre nós</h2>
             <p>
-                Somos uma papelaria dedicada a oferecer os melhores materiais para 
-                estudantes, artistas e profissionais. Aqui você encontra tudo o que 
+                Somos uma papelaria dedicada a oferecer os melhores materiais para
+                estudantes, artistas e profissionais. Aqui você encontra tudo o que
                 precisa para estudar, criar e se organizar com estilo.
             </p>
         </section>
 
+        <!-- PRODUTOS COM IMAGENS E PREÇOS -->
         <section class="produtos">
             <h2>Nossos produtos</h2>
-            <ul>
-                <li>📚 Cadernos e agendas</li>
-                <li>🖊️ Canetas, lápis e marcadores</li>
-                <li>🎨 Materiais de pintura e desenho</li>
-                <li>📎 Itens de escritório e organização</li>
-                <li>🎁 Presentes criativos</li>
-            </ul>
+            <div class="grid-produtos">
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=400" alt="Caderno">
+                    <h3>Caderno Universitário</h3>
+                    <p class="preco">R$ 24,90</p>
+                    <button class="btn-comprar" data-produto="Caderno Universitário" data-preco="24.90">
+                        Adicionar ao carrinho
+                    </button>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?w=400" alt="Canetas coloridas">
+                    <h3>Kit de Canetas Coloridas</h3>
+                    <p class="preco">R$ 18,50</p>
+                    <button class="btn-comprar" data-produto="Kit de Canetas" data-preco="18.50">
+                        Adicionar ao carrinho
+                    </button>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=400" alt="Lápis de cor">
+                    <h3>Lápis de Cor (24 cores)</h3>
+                    <p class="preco">R$ 32,00</p>
+                    <button class="btn-comprar" data-produto="Lápis de Cor 24 cores" data-preco="32.00">
+                        Adicionar ao carrinho
+                    </button>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=400" alt="Agenda">
+                    <h3>Agenda 2026</h3>
+                    <p class="preco">R$ 39,90</p>
+                    <button class="btn-comprar" data-produto="Agenda 2026" data-preco="39.90">
+                        Adicionar ao carrinho
+                    </button>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1568205612837-017257d2310a?w=400" alt="Marcadores">
+                    <h3>Marcadores Pastel</h3>
+                    <p class="preco">R$ 27,90</p>
+                    <button class="btn-comprar" data-produto="Marcadores Pastel" data-preco="27.90">
+                        Adicionar ao carrinho
+                    </button>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=400" alt="Estojo">
+                    <h3>Estojo Escolar</h3>
+                    <p class="preco">R$ 21,00</p>
+                    <button class="btn-comprar" data-produto="Estojo Escolar" data-preco="21.00">
+                        Adicionar ao carrinho
+                    </button>
+                </div>
+
+            </div>
         </section>
 
-        <section class="promocao">
-            <h2>Oferta especial</h2>
-            <p>Clique no botão abaixo e descubra seu cupom de desconto exclusivo!</p>
-            <button id="btnCupom">Quero meu cupom 🎉</button>
+        <!-- CARRINHO / RESUMO -->
+        <section class="carrinho">
+            <h2>🛒 Seu carrinho</h2>
+            <p id="listaCarrinho">Nenhum item adicionado ainda.</p>
+            <p><strong>Total: <span id="total">R$ 0,00</span></strong></p>
+            <button id="btnCupom">Finalizar compra 🎉</button>
             <p id="mensagem" class="mensagem"></p>
         </section>
     </main>
